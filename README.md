@@ -21,7 +21,7 @@
 - **Python 环境**（源码运行）：Python 3.11+，依赖见 `requirements.txt`
 
 ## 📦 快速开始（直接运行）
-1. 下载最新 Release 中的 [流量监控_v3.3_win64.zip](https://github.com/XDF172/TrafficMonitor/releases/download/v3.3/v3.3_win64.zip)
+1. 下载最新 Release 中的 [流量监控_v3.3_win64.zip] https://github.com/XDF172/TrafficMonitor/releases/download/v3.3/v3.3_win64.zip
 2. 确保已安装 [Npcap](https://npcap.com/)（勾选 WinPcap 兼容模式）
 3. **右键** `流量监控.exe` → **以管理员身份运行**
 4. 选择网卡，点击 **“开始抓包”**
